@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Experience L'Étoile, a Michelin-starred culinary sanctuary. Indulge in innovative modern French gastronomy, exquisite chef-crafted tasting menus, and rare vintage wine pairings.">
+  <title>L'Étoile | Fine Dining & Gastronomy Restaurant (Light Theme)</title>
+  <link rel="stylesheet" href="style-light.css">
+</head>
+<body>
+
+  <!-- Custom Cursor Follower -->
+  <div class="cursor-follower" id="cursorFollower"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- Luxury Preloader -->
+  <div class="preloader">
+    <div class="loader-logo">L'ÉTOILE</div>
+    <div class="loader-line-container">
+      <div class="loader-line"></div>
+    </div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header class="header">
+    <div class="container">
+      <a href="#" class="logo">L'ÉTOILE<span>.</span></a>
+      <nav class="nav-menu">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#story" class="nav-link">Our Story</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#signatures" class="nav-link">Signatures</a>
+        <a href="#reservations" class="nav-link">Reservations</a>
+        <div class="nav-cta">
+          <a href="#reservations" class="btn btn-secondary">Book a Table</a>
+        </div>
+      </nav>
+      <button class="menu-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-bg">
+        <img src="assets/images/hero_dish.png" alt="Michelin Star Culinary Presentation" class="hero-image">
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="container">
+        <span class="hero-tagline">A Michelin-Starred Sanctuary</span>
+        <h1 class="hero-title gold-gradient-text">The Art of Fine Dining</h1>
+        <p class="hero-desc">Where modern French culinary innovation meets centuries of gastronomy tradition. Every plate tells an exquisite story of texture, taste, and precision.</p>
+        <div class="hero-buttons">
+          <a href="#menu" class="btn btn-primary">Explore Menu</a>
+          <a href="#reservations" class="btn btn-secondary">Reserve a Table</a>
+        </div>
+      </div>
+      <a href="#story" class="scroll-indicator">
+        <span>Scroll Down</span>
+        <div class="mouse-icon">
+          <div class="mouse-wheel"></div>
+        </div>
+      </a>
+    </section>
+
+    <!-- Story / Concept Section -->
+    <section id="story" class="section-padding story-section">
+      <div class="container">
+        <div class="story-grid">
+          <div class="story-text reveal-left">
+            <span class="section-subtitle">Our Philosophy</span>
+            <h2 class="story-title">A Symphony of Soil, Sea, & Culinary Craft</h2>
+            <p>At L'Étoile, we believe gastronomy is a dialogue between the untamed cycles of nature and the precise hand of the artisan. Our ingredients are sourced daily from small-scale bio-dynamic growers, coastal foragers, and historical French vineyards.</p>
+            <p>Under the direction of Chef de Cuisine Jean-Luc Laurent, our kitchen elevates traditional French culinary methods with contemporary, science-driven techniques to construct sensory experiences that linger far beyond the final course.</p>
+            <div class="chef-signature">
+              <div class="chef-name">
+                Jean-Luc Laurent
+                <span>Chef de Cuisine</span>
+              </div>
+              <!-- Simulated Chef Signature SVG -->
+              <svg class="signature-svg" viewBox="0 0 100 40" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 25 C 20 5, 25 35, 30 15 C 35 -5, 45 10, 50 30 C 55 40, 70 15, 80 20 C 90 25, 95 10, 99 22" fill="none" stroke="#9e7f44" stroke-width="1.5" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+          <div class="story-image-container reveal-right">
+            <div class="story-image-wrapper">
+              <img src="assets/images/interior_ambiance.png" alt="L'Étoile Restaurant Interior Ambiance" class="story-img">
+            </div>
+            <div class="story-badge">
+              <span class="story-badge-year">Est. 2012</span>
+              <span class="story-badge-text">Michelin Guide Recommended</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Menu Showcase -->
+    <section id="menu" class="section-padding menu-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">A Sensory Journey</span>
+          <h2 class="section-title">The Seasonal Menu</h2>
+        </div>
+        
+        <div class="menu-tabs reveal">
+          <button class="menu-tab-btn active" data-category="signature">Signatures</button>
+          <button class="menu-tab-btn" data-category="starters">Starters</button>
+          <button class="menu-tab-btn" data-category="mains">Mains</button>
+          <button class="menu-tab-btn" data-category="desserts">Desserts</button>
+          <button class="menu-tab-btn" data-category="wine">Wine List</button>
+        </div>
+
+        <div class="menu-grid">
+          <!-- Populated dynamically via app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Chef's Signature Spotlight Slider -->
+    <section id="signatures" class="section-padding signature-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Exquisite Creations</span>
+          <h2 class="section-title">Chef's Spotlight</h2>
+        </div>
+
+        <div class="signature-slider-container reveal-scale">
+          <div class="signature-slides">
+            
+            <!-- Slide 1 -->
+            <div class="signature-slide active">
+              <div class="sig-image-wrapper">
+                <img src="assets/images/hero_dish.png" alt="Roasted Brittany Lobster" class="sig-img">
+              </div>
+              <div class="sig-content">
+                <span class="sig-label">Plated Poetry</span>
+                <h3 class="sig-title">Le Homard Rôti au Beurre</h3>
+                <p class="sig-desc">Sourced from the rocky depths of Brittany, this slow-roasted lobster represents the pinnacle of seafood refinement. We cook it gently over glowing beechwood embers, glazing it repeatedly with seaweed butter and its own coral reduction, finished with hand-foraged coastal sea samphire.</p>
+                <div class="sig-pairing">
+                  <span class="sig-pairing-label">Sommelier Pairing</span>
+                  <p class="sig-pairing-text">Meursault 1er Cru "Les Perrières" 2018 — A buttery, toasted oak white Burgundy with a sharp limestone finish.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="signature-slide">
+              <div class="sig-image-wrapper">
+                <img src="assets/images/signature_mains.png" alt="Wagyu Beef Fillet with Black Truffles" class="sig-img">
+              </div>
+              <div class="sig-content">
+                <span class="sig-label">Gourmet Masterpiece</span>
+                <h3 class="sig-title">Le Filet de Boeuf Wagyu</h3>
+                <p class="sig-desc">Sourced from selected Japanese heritage herds, our A5 Wagyu beef is prepared using a double-sear method, locking in savory juices. Plated atop a velvety black winter truffle potato purée, accompanied by glazed wild chanterelles and finished with a rich port wine reduction.</p>
+                <div class="sig-pairing">
+                  <span class="sig-pairing-label">Sommelier Pairing</span>
+                  <p class="sig-pairing-text">Château Mouton Rothschild 2010 — Bold tannins, dense blackcurrant notes, and a complex leather and graphite bouquet.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="signature-slide">
+              <div class="sig-image-wrapper">
+                <img src="assets/images/sommelier_wine.png" alt="Aged Bordeaux and Champagne Selection" class="sig-img">
+              </div>
+              <div class="sig-content">
+                <span class="sig-label">Liquid Gold</span>
+                <h3 class="sig-title">The Cellar Selection</h3>
+                <p class="sig-desc">Our subterranean cellars houses over 400 vintages, representing historical terroir from Bordeaux, Burgundy, Champagne, and the Loire Valley. Curated daily, our Sommelier pairs rare wines to match each courses' profile, providing a fluid transition of flavors throughout your tasting journey.</p>
+                <div class="sig-pairing">
+                  <span class="sig-pairing-label">Sommelier Selection</span>
+                  <p class="sig-pairing-text">Dom Pérignon Vintage 2012 — A legendary vintage offering vibrant bubbles, brioche aromas, and smoky flint notes.</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Slider Controls -->
+          <div class="slider-controls">
+            <button class="slider-btn slider-btn-prev" aria-label="Previous signature creation">
+              <svg viewBox="0 0 24 24">
+                <path d="M15.41 16.59L10.83 12l4.58-4.59L14 6l-6 6 6 6 1.41-1.41z"/>
+              </svg>
+            </button>
+            <button class="slider-btn slider-btn-next" aria-label="Next signature creation">
+              <svg viewBox="0 0 24 24">
+                <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/>
+              </svg>
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reservations" class="section-padding reservation-section">
+      <div class="container">
+        <div class="reservation-grid">
+          <div class="res-info reveal-left">
+            <span class="section-subtitle">Experience L'Étoile</span>
+            <h2 class="res-info-title">Secure Your Culinary Seat</h2>
+            <p class="res-info-desc">To preserve our intimate dining standard, reservations are highly recommended. We accept bookings up to 30 days in advance. For parties larger than 6 guests, please contact our Guest Relations desk directly.</p>
+            
+            <div class="contact-blocks">
+              <div class="contact-block">
+                <div class="contact-icon-wrapper">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-label">Location</div>
+                  <div class="contact-value">12 Rue du Faubourg Saint-Honoré, Paris</div>
+                </div>
+              </div>
+
+              <div class="contact-block">
+                <div class="contact-icon-wrapper">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-label">Reservations Desk</div>
+                  <div class="contact-value">+33 1 42 65 00 00</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="booking-card-wrapper reveal-right">
+            <div class="booking-card">
+              
+              <!-- Form Success Overlay -->
+              <div class="form-success-overlay" id="formSuccess">
+                <div class="success-icon">✓</div>
+                <h3 class="success-title">Table Confirmed</h3>
+                <p class="success-text">Thank you, <strong id="confirmName"></strong>. We have secured your reservation for <span id="confirmDetails"></span>. A confirmation details package has been sent to your email.</p>
+              </div>
+
+              <form class="booking-form" id="reservationForm">
+                
+                <div class="form-group form-group-full">
+                  <label for="resName">Full Name</label>
+                  <input type="text" id="resName" class="form-input" placeholder="Your Name" required>
+                </div>
+
+                <div class="form-group form-group-full">
+                  <label for="resEmail">Email Address</label>
+                  <input type="email" id="resEmail" class="form-input" placeholder="you@example.com" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="resDate">Select Date</label>
+                  <input type="date" id="resDate" class="form-input" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="resTime">Select Time</label>
+                  <select id="resTime" class="form-input" required>
+                    <option value="" disabled selected>Select Time</option>
+                    <option value="19:00">07:00 PM</option>
+                    <option value="19:30">07:30 PM</option>
+                    <option value="20:00">08:00 PM</option>
+                    <option value="20:30">08:30 PM</option>
+                    <option value="21:00">09:00 PM</option>
+                    <option value="21:30">09:30 PM</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="resGuests">Guests</label>
+                  <select id="resGuests" class="form-input" required>
+                    <option value="1">1 Guest</option>
+                    <option value="2" selected>2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="5">5 Guests</option>
+                    <option value="6">6 Guests</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="resArea">Dining Area</label>
+                  <select id="resArea" class="form-input" required>
+                    <option value="Grand Salon">Grand Salon</option>
+                    <option value="Chef's Table">Chef's Table (Tasting Only)</option>
+                    <option value="Glass Conservatory">Glass Conservatory</option>
+                  </select>
+                </div>
+
+                <div class="form-group form-group-full">
+                  <button type="submit" class="btn btn-primary">Verify Availability</button>
+                </div>
+              </form>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section-padding testimonials-section">
+      <div class="container">
+        <div class="testimonial-slider reveal-scale">
+          <div class="testimonial-slides">
+            
+            <!-- Slide 1 -->
+            <div class="testimonial-slide active">
+              <div class="stars">
+                <!-- 5 Stars SVG -->
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              </div>
+              <p class="testimonial-quote">"An extraordinary exploration of sensory artistry. Chef Jean-Luc Laurent orchestrates a quiet revolution of French flavor profiles that is both deeply moving and intellectually engaging."</p>
+              <span class="testimonial-author">The Michelin Guide<span>Three Star Review</span></span>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="testimonial-slide">
+              <div class="stars">
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              </div>
+              <p class="testimonial-quote">"The Wagyu fillet is nothing short of miraculous, while the wine list reaches heights that most restaurants only dream of. L'Étoile remains the crown jewel of modern French gastronomy."</p>
+              <span class="testimonial-author">Paris Gastronomy Review<span>Lead Culinary Columnist</span></span>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="testimonial-slide">
+              <div class="stars">
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              </div>
+              <p class="testimonial-quote">"From the custom hand-crafted dinnerware to the precise temperature of the dining room and the liquid gold wine pairings, L'Étoile provides an unparalleled level of sensory perfection."</p>
+              <span class="testimonial-author">Lady Evelyn Sinclair<span>Private Epicurean Connoisseur</span></span>
+            </div>
+
+          </div>
+          
+          <div class="testimonial-dots">
+            <!-- Populated via JavaScript -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        
+        <div class="footer-col">
+          <h2 class="footer-logo">L'ÉTOILE<span>.</span></h2>
+          <p class="footer-desc">A culinary sanctuary exploring the intersections of modern molecular innovation and traditional French gastronomy. Honored with three Michelin stars.</p>
+          <div class="footer-socials">
+            <!-- Simulated Socials -->
+            <a href="#" class="social-icon" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Facebook">
+              <svg viewBox="0 0 24 24"><path d="M9 8H7v3h2v9h4v-9h3.61L17 8h-4V7.22c0-.52.37-.62.53-.62H17V3h-3.6C10.07 3 9 5.22 9 7.22V8z"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="X (formerly Twitter)">
+              <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-title">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#home" class="footer-link">Home</a></li>
+            <li><a href="#story" class="footer-link">Our Story</a></li>
+            <li><a href="#menu" class="footer-link">Gastronomy Menu</a></li>
+            <li><a href="#signatures" class="footer-link">Chef's Signatures</a></li>
+            <li><a href="#reservations" class="footer-link">Table Bookings</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-title">Hours</h4>
+          <div class="footer-info">
+            <p><strong>Dinner Service</strong><br>Tuesday — Saturday<br>07:00 PM — 11:30 PM</p>
+            <p><strong>Sunday & Monday</strong><br>Closed for Menu Innovation</p>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-title">Newsletter</h4>
+          <p class="footer-newsletter-text">Join our private circle to receive early access to seasonal tasting menu releases and special events.</p>
+          <form class="newsletter-form">
+            <input type="email" class="newsletter-input" placeholder="Your Email Address" aria-label="Your Email Address" required>
+            <button type="submit" class="newsletter-btn" aria-label="Subscribe">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </form>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2026 L'Étoile Restaurant. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#" class="footer-bottom-link">Privacy Policy</a>
+          <a href="#" class="footer-bottom-link">Terms of Service</a>
+          <a href="#" class="footer-bottom-link">Accessibility</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

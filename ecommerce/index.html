@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>L'Étoile Boutique | Minimal E-Commerce</title>
+  <meta name="description" content="Shop the exclusive collection of L'Étoile. Minimalist e-commerce experience.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Glassmorphism Navigation -->
+  <nav class="glass-nav">
+    <div class="nav-container">
+      <a href="#" class="logo">L'Étoile Boutique</a>
+      <div class="nav-actions">
+        <button id="cartBtn" class="cart-btn" aria-label="Open Cart">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero-section">
+    <div class="hero-content">
+      <h1 class="hero-title">Elevate Your Senses</h1>
+      <p class="hero-desc">Discover our curated selection of exclusive culinary artifacts, rare vintages, and artisanal merchandise.</p>
+      <ul class="hero-benefits">
+        <li>Free Shipping on Orders Over $150</li>
+        <li>Curated by Michelin-Star Chefs</li>
+        <li>Exclusive Limited Editions</li>
+      </ul>
+      <a href="#shop" class="btn btn-cta">Shop Collection</a>
+    </div>
+    <!-- Background blurred effect element -->
+    <div class="bg-blur-blob"></div>
+  </header>
+
+  <!-- Product Listing -->
+  <main id="shop" class="shop-section">
+    <div class="shop-container">
+      <h2 class="section-title">Featured Collection</h2>
+      <div class="product-grid" id="productGrid">
+        <!-- Products injected via JS -->
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 L'Étoile Boutique. All rights reserved.</p>
+  </footer>
+
+  <!-- Slide-out Cart Overlay -->
+  <div class="cart-overlay" id="cartOverlay">
+    <div class="cart-panel">
+      <div class="cart-header">
+        <h2>Your Cart</h2>
+        <button id="closeCart" class="close-btn" aria-label="Close Cart">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <!-- Cart items injected via JS -->
+        <p class="empty-cart-msg">Your cart is empty.</p>
+      </div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Total:</span>
+          <span id="cartTotalValue">$0.00</span>
+        </div>
+        <button class="btn btn-cta checkout-btn">Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
